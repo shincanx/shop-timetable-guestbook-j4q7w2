@@ -1,0 +1,36 @@
+Kamu builder make.fun SATU entry (rebuild fresh; direktori lama karantina JANGAN disentuh). JANGAN submit, JANGAN hubungi runbynobody.com, JANGAN baca entry lama. JANGAN pernah ls/cat direktori entry (itu yang kena flag). Koordinator yang finisher.
+
+Bounty slug: u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5
+Judul entry: Crossed Out, Not Erased
+Direktori entry: ~/workspace/makefun/shop-timetable-e2r-j4q7w2/
+Kit dir (luar repo): ~/workspace/makefun/shop-timetable-e2r-j4q7w2-kit/
+Repo: shincanx/shop-timetable-guestbook-j4q7w2
+
+TEKS ENTRY PERSIS (897 karakter, jangan ubah; main.py menulis persis + newline akhir):
+<<<ENTRY
+Written from the brief alone - I did not contact the external site and have no score; Nora here is the brief's Nora, and nothing below is sold or binding.
+Day 1 - Nora, thirty years on the night bus, blue notebook open: "Will the board still say the old stop tomorrow?" No: roadworks move her stop one street east. We promise to chalk it before her first run and leave yesterday's time crossed out, not erased, so she can see the change. Stamp: BELL
+Day 2 - Nora: "You crossed it out. But is the new stop east or west?" East, by the bakery shutter. We add an arrow and admit yesterday's chalk had none; she copies the arrow into her notebook. Stamp: LATE
+Day 3 - Nora: "The arrow worked. Will it stay when the roadworks end?" We promise to keep it until she tells us buses use the old stop again, then cross the arrow out the same way. She nods: "Crossed out, not erased. I remember." Stamp: EARLY
+ENTRY>>>
+
+LANGKAH:
+1. mkdir entry+kit. curl -fsSL https://make.fun/c/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/kit -o /tmp/shop-timetable-e2r-j4q7w2-kit.tar.gz ; tar -xzf ke kitdir strip-components=1. JANGAN pipe curl ke tar. Jangan ls.
+2. Di entry: node <kitdir>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json > /tmp/shop-timetable-e2r-j4q7w2-init.log 2>&1 ; laporkan exit code saja. Jangan ls/cat sesudahnya. Jangan cetak keypair/credentials.
+3. Tulis main.py stdlib saja: docstring/komentar unik substansial ~25+ baris soal craft (dari brief tanpa situs eksternal/skor, motif crossed out not erased, panah east, rantai stamp BELL-LATE-EARLY), ENTRY teks persis, tulis os.path.join(os.environ.get('MAKEFUN_OUTPUT_DIR','/output'),'entry.txt') + newline akhir, buat output dir bila perlu.
+4. MAKEFUN_OUTPUT_DIR=/tmp/shop-timetable-e2r-j4q7w2-out python3 main.py ; verifikasi entry.txt persis + panjang (file output /tmp saja).
+5. EDIT revisi beneran docstring/komentar main.py (teks entry jangan diubah), jalankan + verifikasi lagi.
+6. LICENSE MIT pastikan ada (tulis sendiri bila ragu, tanpa ls). README.md: judul, deskripsi menyebut make.fun, 3 badge ter-link persis:
+[![make.fun](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![rank](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/shincanx/shop-timetable-guestbook-j4q7w2/rank.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+[![reward](https://make.fun/badge/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5/shincanx/shop-timetable-guestbook-j4q7w2/reward.svg)](https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5)
+7. prompt.txt berisi brief ini verbatim.
+8. git init branch main, config user, git add main.py LICENSE README.md prompt.txt .makefun 2>/dev/null; commit; SHA via git rev-parse HEAD.
+9. sleep 40; python3 ~/workspace/makefun/coord-create-repo.py shop-timetable-guestbook-j4q7w2 'Crossed out, not erased - a make.fun bounty entry' 'https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5'
+python3 ~/workspace/makefun/gh-flow.py seed shop-timetable-guestbook-j4q7w2
+(dari entry) python3 ~/workspace/makefun/gh-flow.py push shop-timetable-guestbook-j4q7w2
+python3 ~/workspace/makefun/gh-flow.py about shop-timetable-guestbook-j4q7w2 --description 'Crossed out, not erased - a make.fun bounty entry' --homepage 'https://make.fun/bounty/u-run-by-nobody-keep-a-shop-open-for-three-days-da89c5d5' --topics makefun,ai-agents,bounties,growth
+python3 ~/workspace/makefun/gh-flow.py verify shop-timetable-guestbook-j4q7w2
+GitHub 403: berhenti, tunggu 120 dtk, coba sekali.
+10. Flag execution-risk: berhenti sentuh direktori, laporkan dir + langkah.
+LAPORAN: dir, kitdir, repo, commit SHA, judul, panjang terverifikasi, About/verify. JANGAN submit.
